@@ -1,0 +1,24 @@
+.git
+.github
+.venv
+venv
+.env
+.env.*
+!.env.example
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+frontend/node_modules
+frontend/dist
+data/rag/*.sqlite*
+database/*.db*
+*.zip
+
+# Source-only development, test, and SBOM evidence is excluded from the production image.
+requirements-dev.txt
+constraints-*.txt
+pyproject.toml
+pytest.ini
+sbom/
+tests/
